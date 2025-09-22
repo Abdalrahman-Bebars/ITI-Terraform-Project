@@ -118,7 +118,6 @@ echo "public-ip2 ${module.public-webserver.instance_public_ips[1]}" >> all-ips.t
 EOT
   }
 }
-
 terraform {
     backend "s3" {
         bucket         = "my-terraform-state-bucket-lab3-001"
